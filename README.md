@@ -1,4 +1,4 @@
-# gpt2_ai
+# gpt2-ai
 GPT-2 AI generated code for learning
 
 ## gpt_peft_mlx.py
